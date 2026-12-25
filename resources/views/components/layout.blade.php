@@ -24,7 +24,7 @@
     </head>
     <body class="bg-cream font-text text-ink">
         <x-nav />
-        <main class="max-w-350 p-2 mx-auto">
+        <main class="max-w-300 p-2 mx-auto">
             {{ $slot }}
         </main>
         <x-footer />
