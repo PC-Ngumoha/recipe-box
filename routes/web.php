@@ -1,5 +1,6 @@
 <?php
 
+use App\Models\Recipe;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -11,7 +12,13 @@ Route::get('/about', function () {
 });
 
 Route::get('/recipes', function () {
-    return view('recipes');
+    $recipes = Recipe::all();
+
+    // dd($recipes);
+
+    return view('recipes', [
+        'recipes' => $recipes
+    ]);
 });
 
 Route::get('/login', function () {
